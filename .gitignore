@@ -1,0 +1,7 @@
+bin/
+obj/
+.vs/
+*.user
+*.suo
+store-frontend/node_modules/
+store-frontend/dist/
